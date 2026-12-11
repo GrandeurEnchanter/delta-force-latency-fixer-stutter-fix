@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grandeurenchanter.github.io/delta-force-latency-fixer-stutter-fix/sitemap.xml
